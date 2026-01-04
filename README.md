@@ -42,7 +42,7 @@ A real-time, high-performance React Native application built with **Expo Router*
 
 | Landing Page | Details View | API Counter |
 | :--- | :--- | :--- |
-| ![Landing](https://via.placeholder.com/200x400?text=Live+Prices) | ![Details](https://via.placeholder.com/200x400?text=Price+Stats) | ![Counter](https://via.placeholder.com/200x400?text=API+Stats) |
+| ![Landing](https://github.com/user-attachments/assets/5fdfed13-0f3a-424a-966a-e33f6e343fc9) | ![Details](https://github.com/user-attachments/assets/13ff9bcc-cf38-48d1-9a48-ef339a15cc52) | ![Counter](https://github.com/user-attachments/assets/ce6014df-fc59-40ba-a84e-bf1a452b3507) |
 
 ## ⚖️ Disclaimer
 
